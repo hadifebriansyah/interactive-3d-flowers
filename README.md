@@ -3,7 +3,7 @@
 What's up! Glad you made it here ⚡  
 If you dropped in from my Instagram (**[@hadi.f.hrp](https://instagram.com/hadi.f.hrp)**) or found this through my portfolio, welcome aboard.
 
-**Celestial Botanical 3D** is an interactive 3D generative floral visual that runs right inside your browser. Zero coding background? No problem at all—you can either try the live version immediately or get it running on your own laptop in about 2 minutes.
+**Celestial Botanical 3D** is an interactive 3D generative floral visual that runs right inside your browser. Zero coding background—or just curious and want to learn how it works? No problem at all—you can either try the live version immediately, dive into the code to learn and experiment, or get it running on your own laptop in about 2 minutes.
 
 ---
 
