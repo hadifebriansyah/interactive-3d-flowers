@@ -10,6 +10,10 @@ If you dropped in from my Instagram (**[@hadi.f.hrp](https://instagram.com/hadi.
 ## ⚡ Try It Live
 Skip the setup and check it out straight in your browser:  
 👉 **[Launch Celestial Botanical 3D](https://hadifebriansyah.github.io/interactive-3d-flowers/)**
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Launch-FACC15?style=for-the-badge)](https://hadifebriansyah.github.io/celestial-botanical-3d/)
+![HTML5](https://img.shields.io/badge/HTML5-111827?style=for-the-badge&logo=html5&logoColor=FACC15)
+![JavaScript](https://img.shields.io/badge/JavaScript-111827?style=for-the-badge&logo=javascript&logoColor=FACC15)
+[![Instagram](https://img.shields.io/badge/Instagram-@hadi.f.hrp-111827?style=for-the-badge&logo=instagram&logoColor=FACC15)](https://instagram.com/hadi.f.hrp)
 
 ---
 
