@@ -9,7 +9,7 @@ If you dropped in from my Instagram (**[@hadi.f.hrp](https://instagram.com/hadi.
 
 ## ⚡ Try It Live
 Skip the setup and check it out straight in your browser:  
-👉 **[Launch Celestial Botanical 3D](https://hadifebriansyah.github.io/celestial-botanical-3d/)**
+👉 **[Launch Celestial Botanical 3D](https://hadifebriansyah.github.io/interactive-3d-flowers/)**
 
 ---
 
